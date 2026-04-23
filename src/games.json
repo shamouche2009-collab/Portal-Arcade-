@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "category": "Puzzle",
+    "iframeUrl": "https://play2048.co/",
+    "thumbnail": "https://images.unsplash.com/photo-1614332287897-cdc485fa562d?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "description": "The classic block-stacking puzzle game.",
+    "category": "Classic",
+    "iframeUrl": "https://tetris.com/play-tetris",
+    "thumbnail": "https://images.unsplash.com/photo-1628202926206-c63a34b1e38d?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "chess",
+    "title": "Chess",
+    "description": "Play chess against the computer or a friend.",
+    "category": "Strategy",
+    "iframeUrl": "https://www.chess.com/play/computer",
+    "thumbnail": "https://images.unsplash.com/photo-1528819622765-d6bcf132f793?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "pacman",
+    "title": "Pac-Man",
+    "description": "Guide Pac-Man through the maze and eat all the dots.",
+    "category": "Arcade",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": "snake",
+    "title": "Snake",
+    "description": "Eat the apples to grow the snake as long as possible.",
+    "category": "Classic",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=800&auto=format&fit=crop"
+  }
+]

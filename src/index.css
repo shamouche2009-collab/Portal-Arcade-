@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-arcade-bg: #020617; /* slate-950 */
+  --color-arcade-aside: #0f172a; /* slate-900 */
+  --color-arcade-card: #0f172a; /* slate-900 */
+  --color-arcade-accent: #6366f1; /* indigo-500 */
+  --color-arcade-line: #1e293b; /* slate-800 */
+}
+
+@layer base {
+  body {
+    @apply bg-arcade-bg text-slate-200 font-sans antialiased;
+  }
+}
+
+.data-row {
+  @apply border-b border-arcade-line transition-all duration-200 cursor-pointer hover:bg-slate-800/50;
+}
+
+.col-header {
+  @apply text-xs font-semibold text-slate-500 uppercase tracking-widest;
+}
+
+.data-value {
+  @apply font-mono tracking-tighter text-slate-400;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-slate-900 rounded-full;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-slate-700 hover:bg-slate-600 rounded-full transition-colors;
+}
